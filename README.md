@@ -1,9 +1,8 @@
-# Box Office × Soundtracks: What Drives a Film's Success?
+# Box Office & Soundtracks: What Drives a Film's Success?
 
-An end-to-end data project that scrapes, joins, and models **313 English-language films (2021–2026) that grossed over $10M domestically**, to test which factors predict box office performance and whether a film's soundtrack popularity follows its commercial success.
+This project that scrapes, joins, and models **313 English-language films (2021–2026) that grossed over $10M domestically**, to test which factors predict box office performance and whether a film's soundtrack popularity follows its commercial success.
 
-**Team:** Aman Jha & Yining Deng · Final project for CS 2316 (Data Manipulation for Engineering Applications)
-**Video walkthrough:** [youtu.be/xLIgGoB3oLc](https://youtu.be/xLIgGoB3oLc)
+**Team:** Aman Jha & Y. Deng · Final project for CS 2316 (Intro to Data Manipulation)
 
 **Stack:** Python · pandas · NumPy · scikit-learn · BeautifulSoup · requests · Matplotlib · Seaborn · Google Colab
 
@@ -24,7 +23,7 @@ An end-to-end data project that scrapes, joins, and models **313 English-languag
 
 ## Data pipeline
 
-Four sources, joined into one cleaned dataset:
+Our four sources combined into one cleaned dataset:
 
 ```
 Box Office Mojo (HTML scrape, 2021–2026)
@@ -137,5 +136,3 @@ Open `CS2316final.ipynb` and point the analysis functions at `phase2.csv` (the n
 Re-running data collection from scratch requires:
 - a TMDB API token (replace `<API KEY>` in the notebook),
 - `title.basics.tsv.gz` and `title.ratings.tsv.gz` from [datasets.imdbws.com](https://datasets.imdbws.com/).
-
-> **Note:** Deezer began blocking our API requests after data collection finished, so the soundtrack step may not be reproducible. `phase2.csv` is the snapshot all results are based on.
